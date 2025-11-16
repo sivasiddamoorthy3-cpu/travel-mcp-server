@@ -326,7 +326,7 @@ func handleGetTicketHistory(ctx context.Context, request mcp.CallToolRequest) (*
 	return mcp.NewToolResultText(string(data)), nil
 }
 
-// generateSeatNumber creates a random seat number
+// generateSeatNumber creates a random seat number for the ticket
 func generateSeatNumber() string {
 	rows := []string{"A", "B", "C", "D", "E", "F"}
 	row := rows[len(uuid.New().String())%len(rows)]
